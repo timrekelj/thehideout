@@ -16,7 +16,7 @@ cask "thehideout" do
   desc "Chat and voice client for thehideout"
   homepage "https://github.com/timrekelj/thehideout"
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "thehideout.app"
 
